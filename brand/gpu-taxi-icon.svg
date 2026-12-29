@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-label="GPU Taxi Cloud app icon">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1D24"/>
+      <stop offset="100%" stop-color="#101216"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="52%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#F5A623" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F5A623" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyGrad" x1="120" y1="184" x2="392" y2="342" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFC42E"/>
+      <stop offset="55%" stop-color="#F5A623"/>
+      <stop offset="100%" stop-color="#E08E12"/>
+    </linearGradient>
+    <linearGradient id="cloudGrad" x1="210" y1="96" x2="365" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9BA6B8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7B8698" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="bracketGrad" x1="68" y1="168" x2="96" y2="358" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A5260"/>
+      <stop offset="100%" stop-color="#2A2F38"/>
+    </linearGradient>
+    <linearGradient id="fanRim" x1="0" y1="-58" x2="0" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#353B47"/>
+      <stop offset="100%" stop-color="#171A20"/>
+    </linearGradient>
+    <linearGradient id="bladeGrad" x1="-38" y1="-38" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5E9F0"/>
+      <stop offset="100%" stop-color="#9BA3B0"/>
+    </linearGradient>
+    <linearGradient id="goldPin" x1="0" y1="340" x2="0" y2="368" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="100%" stop-color="#D49116"/>
+    </linearGradient>
+    <g id="gpuFan">
+      <circle cx="0" cy="0" r="60" fill="#121419"/>
+      <circle cx="0" cy="0" r="56" fill="url(#fanRim)" stroke="#2C313B" stroke-width="3"/>
+      <circle cx="0" cy="0" r="47" fill="#14171D"/>
+      <g fill="url(#bladeGrad)">
+        <path d="M 0,-13 C 10,-22 25,-34 15,-43 C 5,-45 -8,-34 -7,-14 Z" transform="rotate(0)"/>
+        <path d="M 0,-13 C 10,-22 25,-34 15,-43 C 5,-45 -8,-34 -7,-14 Z" transform="rotate(60)"/>
+        <path d="M 0,-13 C 10,-22 25,-34 15,-43 C 5,-45 -8,-34 -7,-14 Z" transform="rotate(120)"/>
+        <path d="M 0,-13 C 10,-22 25,-34 15,-43 C 5,-45 -8,-34 -7,-14 Z" transform="rotate(180)"/>
+        <path d="M 0,-13 C 10,-22 25,-34 15,-43 C 5,-45 -8,-34 -7,-14 Z" transform="rotate(240)"/>
+        <path d="M 0,-13 C 10,-22 25,-34 15,-43 C 5,-45 -8,-34 -7,-14 Z" transform="rotate(300)"/>
+      </g>
+      <circle cx="0" cy="0" r="15" fill="#1C2028" stroke="#F5A623" stroke-width="3"/>
+      <circle cx="0" cy="0" r="5" fill="#FFC42E"/>
+    </g>
+  </defs>
+
+  <!-- App Icon Container (macOS / Windows 11 squircle aesthetic) -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bgGrad)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#amberGlow)"/>
+  <rect x="18" y="18" width="476" height="476" rx="110" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="4"/>
+
+  <!-- Centered GPU-Taxi Mark scaled generously for crisp small-icon legibility -->
+  <g transform="translate(28, 36) scale(0.89)">
+    <path d="M 156,204 C 156,170 182,146 214,148 C 228,116 264,98 302,106 C 334,112 356,134 362,162 C 390,164 410,182 410,204 Z"
+          fill="url(#cloudGrad)" stroke="#9BA6B8" stroke-opacity="0.36" stroke-width="3"/>
+
+    <path d="M 218,162 L 228,136 C 231,129 237,125 245,125 L 299,125 C 307,125 313,129 316,136 L 326,162 Z"
+          fill="#FFFBF0" stroke="#232730" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="242" y="139" width="60" height="10" rx="5" fill="#F5A623"/>
+    <rect x="206" y="160" width="132" height="14" rx="5" fill="#232730"/>
+
+    <path d="M 66,166 L 96,166 L 96,356 C 96,363 90,368 83,368 L 78,368 C 71,368 66,363 66,356 L 66,184 L 54,184 C 49,184 46,180 46,175 C 46,170 49,166 54,166 Z"
+          fill="url(#bracketGrad)"/>
+    <rect x="74" y="212" width="12" height="32" rx="3" fill="#121419"/>
+    <rect x="74" y="258" width="12" height="32" rx="3" fill="#121419"/>
+
+    <path d="M 96,180 C 96,172 103,166 111,166 L 398,166 C 414,166 426,174 435,190 L 452,226 C 457,236 460,247 460,258 L 460,322 C 460,334 450,344 438,344 L 111,344 C 103,344 96,337 96,329 Z"
+          fill="url(#bodyGrad)"/>
+    <path d="M 111,171 L 397,171 C 410,171 420,177 428,191"
+          stroke="#FFE082" stroke-opacity="0.7" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="434" y="238" width="26" height="66" rx="6" fill="#1B1F27"/>
+    <rect x="441" y="248" width="19" height="8" rx="3" fill="#FFFBF0"/>
+    <rect x="441" y="264" width="15" height="6" rx="2.5" fill="#4A5260"/>
+    <rect x="441" y="276" width="15" height="6" rx="2.5" fill="#4A5260"/>
+    <rect x="441" y="288" width="15" height="6" rx="2.5" fill="#4A5260"/>
+
+    <g fill="#191C23" opacity="0.92">
+      <rect x="122" y="200" width="18" height="12" rx="2"/>
+      <rect x="158" y="200" width="18" height="12" rx="2"/>
+      <rect x="194" y="200" width="18" height="12" rx="2"/>
+      <rect x="230" y="200" width="18" height="12" rx="2"/>
+      <rect x="266" y="200" width="18" height="12" rx="2"/>
+      <rect x="302" y="200" width="18" height="12" rx="2"/>
+      <rect x="338" y="200" width="18" height="12" rx="2"/>
+      <rect x="374" y="200" width="18" height="12" rx="2"/>
+      <rect x="140" y="212" width="18" height="12" rx="2"/>
+      <rect x="176" y="212" width="18" height="12" rx="2"/>
+      <rect x="212" y="212" width="18" height="12" rx="2"/>
+      <rect x="248" y="212" width="18" height="12" rx="2"/>
+      <rect x="284" y="212" width="18" height="12" rx="2"/>
+      <rect x="320" y="212" width="18" height="12" rx="2"/>
+      <rect x="356" y="212" width="18" height="12" rx="2"/>
+      <rect x="392" y="212" width="18" height="12" rx="2"/>
+    </g>
+
+    <rect x="244" y="344" width="66" height="22" rx="4" fill="#1D2129"/>
+    <g fill="url(#goldPin)">
+      <rect x="251" y="348" width="6" height="14" rx="1.5"/>
+      <rect x="261" y="348" width="6" height="14" rx="1.5"/>
+      <rect x="271" y="348" width="6" height="14" rx="1.5"/>
+      <rect x="285" y="348" width="6" height="14" rx="1.5"/>
+      <rect x="295" y="348" width="6" height="14" rx="1.5"/>
+    </g>
+
+    <circle cx="182" cy="322" r="67" fill="#121419"/>
+    <circle cx="372" cy="322" r="67" fill="#121419"/>
+    <use href="#gpuFan" transform="translate(182, 322)"/>
+    <use href="#gpuFan" transform="translate(372, 322)"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+[project]
+name = "gpu-taxi-cloud"
+version = "1.2.0b1"
+description = "Run GGUF models on your own Google Colab GPU, behind a local OpenAI-compatible address"
+readme = "README.md"
+license = "LicenseRef-MIT-Commons-Clause"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+# google-colab-cli is pinned: sign-in uses some of its internal functions.
+dependencies = ["google-colab-cli==0.8.1", "websocket-client>=1.6", "requests>=2.32"]
+
+[tool.uv]
+package = false

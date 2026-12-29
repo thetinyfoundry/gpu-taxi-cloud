@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPU Taxi Cloud beta</title>
+<link rel="icon" href="/icon.ico">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<!-- Same drawing as brand/gpu-taxi-mark.svg, cropped: the two fans turn while the GPU is working -->
+<svg width="0" height="0" aria-hidden="true" style="position:absolute" fill="none">
+  <defs>
+    <linearGradient id="bodyGrad" x1="120" y1="184" x2="392" y2="342" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFC42E"/>
+      <stop offset="55%" stop-color="#F5A623"/>
+      <stop offset="100%" stop-color="#E08E12"/>
+    </linearGradient>
+    <linearGradient id="cloudGrad" x1="210" y1="96" x2="365" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9BA6B8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#7B8698" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="bracketGrad" x1="68" y1="168" x2="96" y2="358" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A5260"/>
+      <stop offset="100%" stop-color="#2A2F38"/>
+    </linearGradient>
+    <linearGradient id="fanRim" x1="0" y1="-58" x2="0" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#353B47"/>
+      <stop offset="100%" stop-color="#171A20"/>
+    </linearGradient>
+    <linearGradient id="bladeGrad" x1="-38" y1="-38" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5E9F0"/>
+      <stop offset="100%" stop-color="#9BA3B0"/>
+    </linearGradient>
+    <linearGradient id="goldPin" x1="0" y1="340" x2="0" y2="368" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="100%" stop-color="#D49116"/>
+    </linearGradient>
+    <g id="gpuFan">
+      <circle cx="0" cy="0" r="60" fill="#121419"/>
+      <circle cx="0" cy="0" r="56" fill="url(#fanRim)" stroke="#2C313B" stroke-width="3"/>
+      <circle cx="0" cy="0" r="47" fill="#14171D"/>
+      <g class="t-spin" fill="url(#bladeGrad)">
+        <path d="M 0,-13 C 10,-22 25,-34 15,-43 C 5,-45 -8,-34 -7,-14 Z" transform="rotate(0)"/>
+        <path d="M 0,-13 C 10,-22 25,-34 15,-43 C 5,-45 -8,-34 -7,-14 Z" transform="rotate(60)"/>
+        <path d="M 0,-13 C 10,-22 25,-34 15,-43 C 5,-45 -8,-34 -7,-14 Z" transform="rotate(120)"/>
+        <path d="M 0,-13 C 10,-22 25,-34 15,-43 C 5,-45 -8,-34 -7,-14 Z" transform="rotate(180)"/>
+        <path d="M 0,-13 C 10,-22 25,-34 15,-43 C 5,-45 -8,-34 -7,-14 Z" transform="rotate(240)"/>
+        <path d="M 0,-13 C 10,-22 25,-34 15,-43 C 5,-45 -8,-34 -7,-14 Z" transform="rotate(300)"/>
+      </g>
+      <circle cx="0" cy="0" r="15" fill="#1C2028" stroke="#F5A623" stroke-width="3"/>
+      <circle cx="0" cy="0" r="5" fill="#FFC42E"/>
+    </g>
+  </defs>
+  <symbol id="taxi" viewBox="44 100 418 290">
+  <path d="M 156,204 C 156,170 182,146 214,148 C 228,116 264,98 302,106 C 334,112 356,134 362,162 C 390,164 410,182 410,204 Z"
+        fill="url(#cloudGrad)" stroke="#9BA6B8" stroke-opacity="0.40" stroke-width="3"/>
+
+  <path d="M 218,162 L 228,136 C 231,129 237,125 245,125 L 299,125 C 307,125 313,129 316,136 L 326,162 Z"
+        fill="#FFFBF0" stroke="#232730" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="242" y="139" width="60" height="10" rx="5" fill="#F5A623"/>
+  <rect x="206" y="160" width="132" height="14" rx="5" fill="#232730"/>
+
+  <path d="M 66,166 L 96,166 L 96,356 C 96,363 90,368 83,368 L 78,368 C 71,368 66,363 66,356 L 66,184 L 54,184 C 49,184 46,180 46,175 C 46,170 49,166 54,166 Z"
+        fill="url(#bracketGrad)"/>
+  <rect x="74" y="212" width="12" height="32" rx="3" fill="#121419"/>
+  <rect x="74" y="258" width="12" height="32" rx="3" fill="#121419"/>
+
+  <path d="M 96,180 C 96,172 103,166 111,166 L 398,166 C 414,166 426,174 435,190 L 452,226 C 457,236 460,247 460,258 L 460,322 C 460,334 450,344 438,344 L 111,344 C 103,344 96,337 96,329 Z"
+        fill="url(#bodyGrad)"/>
+
+  <path d="M 111,171 L 397,171 C 410,171 420,177 428,191"
+        stroke="#FFE082" stroke-opacity="0.7" stroke-width="4" stroke-linecap="round"/>
+
+  <rect x="434" y="238" width="26" height="66" rx="6" fill="#1B1F27"/>
+  <rect x="441" y="248" width="19" height="8" rx="3" fill="#FFFBF0"/>
+  <rect x="441" y="264" width="15" height="6" rx="2.5" fill="#4A5260"/>
+  <rect x="441" y="276" width="15" height="6" rx="2.5" fill="#4A5260"/>
+  <rect x="441" y="288" width="15" height="6" rx="2.5" fill="#4A5260"/>
+
+  <g fill="#191C23" opacity="0.92">
+    <rect x="122" y="200" width="18" height="12" rx="2"/>
+    <rect x="158" y="200" width="18" height="12" rx="2"/>
+    <rect x="194" y="200" width="18" height="12" rx="2"/>
+    <rect x="230" y="200" width="18" height="12" rx="2"/>
+    <rect x="266" y="200" width="18" height="12" rx="2"/>
+    <rect x="302" y="200" width="18" height="12" rx="2"/>
+    <rect x="338" y="200" width="18" height="12" rx="2"/>
+    <rect x="374" y="200" width="18" height="12" rx="2"/>
+
+    <rect x="140" y="212" width="18" height="12" rx="2"/>
+    <rect x="176" y="212" width="18" height="12" rx="2"/>
+    <rect x="212" y="212" width="18" height="12" rx="2"/>
+    <rect x="248" y="212" width="18" height="12" rx="2"/>
+    <rect x="284" y="212" width="18" height="12" rx="2"/>
+    <rect x="320" y="212" width="18" height="12" rx="2"/>
+    <rect x="356" y="212" width="18" height="12" rx="2"/>
+    <rect x="392" y="212" width="18" height="12" rx="2"/>
+  </g>
+
+  <rect x="244" y="344" width="66" height="22" rx="4" fill="#1D2129"/>
+  <g fill="url(#goldPin)">
+    <rect x="251" y="348" width="6" height="14" rx="1.5"/>
+    <rect x="261" y="348" width="6" height="14" rx="1.5"/>
+    <rect x="271" y="348" width="6" height="14" rx="1.5"/>
+    <rect x="285" y="348" width="6" height="14" rx="1.5"/>
+    <rect x="295" y="348" width="6" height="14" rx="1.5"/>
+  </g>
+
+  <circle cx="182" cy="322" r="67" fill="#121419"/>
+  <circle cx="372" cy="322" r="67" fill="#121419"/>
+
+  <use href="#gpuFan" transform="translate(182, 322)"/>
+  <use href="#gpuFan" transform="translate(372, 322)"/>
+  </symbol>
+</svg>
+
+<header class="top">
+  <svg class="taxi logo" aria-hidden="true"><use href="#taxi"/></svg>
+  <span class="beta">Beta</span>
+  <span id="balance" class="balance"></span>
+  <a id="newer" class="btn small go" target="_blank" rel="noopener" hidden></a>
+  <a id="stars" class="btn bare" target="_blank" rel="noopener" hidden><svg class="solid" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg><span></span></a>
+  <a id="coffee" class="btn bare icon" target="_blank" rel="noopener" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 8h10v4.500a4 4 0 0 1-4 4h-2a4 4 0 0 1-4-4zM13.500 9h1.500a2.200 2.200 0 0 1 0 4.500h-1.700M6.500 2.800v2.200M10.500 2.800v2.200"/></svg></a>
+  <button id="openMenu" class="btn icon"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h7m4 0h3M3 14h3m4 0h7"/><circle cx="12" cy="6" r="2"/><circle cx="8" cy="14" r="2"/></svg></button>
+</header>
+
+<section id="meter" class="meter" hidden>
+  <div class="reading">
+    <div class="clock"><h1 id="headline"></h1><p id="subline" aria-live="polite"></p></div>
+    <dl id="figures" class="figures"></dl>
+    <button id="stop" class="btn dark big"></button>
+  </div>
+</section>
+<div id="street" class="street" hidden><div id="ride" class="road"></div></div>
+
+<div id="alert" class="alert" role="alert" hidden></div>
+
+<main id="setup" class="setup" hidden></main>
+
+<main id="desk" class="desk" hidden>
+  <section class="trip">
+    <div id="idleHead"><h1 data-t="off"></h1><p class="soft" data-t="offSub"></p></div>
+    <ol id="route" class="route"></ol>
+    <div class="options">
+      <label><span data-t="idle"></span><select id="idle"></select></label>
+      <label><span data-t="context"></span><select id="ctx"></select></label>
+    </div>
+  </section>
+  <section id="rides" class="panel" aria-labelledby="hGpu">
+    <h2 id="hGpu" data-t="pickGpu"></h2>
+    <div id="rack" role="radiogroup" aria-labelledby="hGpu"></div>
+    <div class="depart"><button id="start" class="btn go big"></button><p id="startNote" class="soft"></p></div>
+  </section>
+  <section id="gauge" class="panel gauge" hidden></section>
+  <section id="arrived" class="panel" hidden></section>
+  <dl id="facts" class="facts" hidden></dl>
+  <section id="logBox" class="log" aria-labelledby="hLog">
+    <div><h2 id="hLog" data-t="logs"></h2><button id="copyLogs" class="btn small" data-t="copyLogs"></button></div>
+    <pre id="logs" tabindex="0"></pre>
+  </section>
+</main>
+
+<dialog id="modelSheet" class="sheet" aria-labelledby="hModel">
+  <div class="sheet-head"><h2 id="hModel" data-t="pickModel"></h2><button class="btn icon" data-close><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button></div>
+  <div class="tabs" id="modelTabs"><button data-group="preset" data-t="presets"></button><button data-group="library" data-t="library"></button><button data-group="search" data-t="search"></button></div>
+  <input id="hfQuery" type="search" spellcheck="false" autocomplete="off" hidden>
+  <div id="modelList" class="scroll" role="radiogroup" aria-labelledby="hModel"></div>
+</dialog>
+
+<dialog id="linkSheet" class="sheet" aria-labelledby="hLink">
+  <div class="sheet-head"><h2 id="hLink" data-t="linkTitle"></h2><button class="btn icon" data-close><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button></div>
+  <div class="tabs" id="linkTabs"><button data-way="unsloth">Unsloth</button><button data-way="other" data-t="otherApps"></button><button data-way="agent" data-t="withAgent"></button></div>
+  <div id="linkBody" class="scroll"></div>
+</dialog>
+
+<dialog id="menuSheet" class="sheet" aria-labelledby="hMenu">
+  <div class="sheet-head"><h2 id="hMenu" data-t="settings"></h2><button class="btn icon" data-close><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button></div>
+  <div class="tabs" id="menuTabs"><button data-tab="general" data-t="general"></button><button data-tab="history" data-t="history"></button></div>
+  <div id="general" class="scroll">
+    <dl id="info" class="info"></dl>
+    <label class="field"><span data-t="language"></span><select id="language"><option value="it">Italiano</option><option value="en">English</option></select></label>
+    <label class="field"><span data-t="spendMax"></span><select id="spendMax"></select></label>
+    <label class="check"><input type="checkbox" id="notify"><span data-t="notify"></span></label>
+    <label class="check"><input type="checkbox" id="github"><span data-t="githubOn"></span></label>
+    <p id="menuMsg" class="bad" role="status"></p>
+    <div class="row links"><a id="report" class="btn bare small" target="_blank" rel="noopener" data-t="report"></a></div>
+    <div class="row"><button id="logout" class="btn" data-t="logout"></button><button id="quit" class="btn" data-t="quit"></button></div>
+  </div>
+  <div id="history" class="scroll" hidden></div>
+</dialog>
+<script src="/strings.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

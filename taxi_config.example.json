@@ -1,0 +1,8 @@
+{
+  "language": "auto",
+  "client_name": "Unsloth Desktop",
+  "client_url": "http://127.0.0.1:8888/",
+  "panel_port": 8099,
+  "llm_port": 8091,
+  "tunnel_port": 18092
+}

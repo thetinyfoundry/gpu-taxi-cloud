@@ -1,0 +1,187 @@
+[
+ {
+  "id": "preset:Qwen3-8B",
+  "name": "Qwen3 8B",
+  "quant": "UD-Q4_K_XL",
+  "repo": "unsloth/Qwen3-8B-GGUF",
+  "rev": "a6adef130ffb23ddaf1a62fec9dced968c9bc482",
+  "files": [
+   "Qwen3-8B-UD-Q4_K_XL.gguf"
+  ],
+  "size_gb": 4.8,
+  "vram_gb": 4.8,
+  "license": "apache-2.0",
+  "alias": "Qwen3-8B-UD-Q4_K_XL (Colab Cloud)"
+ },
+ {
+  "id": "preset:Llama-3.1-8B",
+  "name": "Llama 3.1 8B",
+  "quant": "Q4_K_M",
+  "repo": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+  "rev": "bf5b95e96dac0462e2a09145ec66cae9a3f12067",
+  "files": [
+   "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf"
+  ],
+  "size_gb": 4.6,
+  "vram_gb": 4.6,
+  "license": "llama3.1",
+  "alias": "Meta-Llama-3.1-8B-Instruct-Q4_K_M (Colab Cloud)"
+ },
+ {
+  "id": "preset:gemma-3-12b",
+  "name": "Gemma 3 12B",
+  "quant": "UD-Q4_K_XL",
+  "repo": "unsloth/gemma-3-12b-it-GGUF",
+  "rev": "d15e4c7dc21dc55d56bf8549db57a71ad8a2a35d",
+  "files": [
+   "gemma-3-12b-it-UD-Q4_K_XL.gguf"
+  ],
+  "size_gb": 6.9,
+  "vram_gb": 6.9,
+  "license": "gemma",
+  "alias": "gemma-3-12b-it-UD-Q4_K_XL (Colab Cloud)"
+ },
+ {
+  "id": "preset:Ministral-3-14B",
+  "name": "Ministral 3 14B",
+  "quant": "UD-Q4_K_XL",
+  "repo": "unsloth/Ministral-3-14B-Instruct-2512-GGUF",
+  "rev": "9b948841b705cc11285ff274b84ba6c885908b19",
+  "files": [
+   "Ministral-3-14B-Instruct-2512-UD-Q4_K_XL.gguf"
+  ],
+  "size_gb": 7.8,
+  "vram_gb": 7.8,
+  "license": "apache-2.0",
+  "alias": "Ministral-3-14B-Instruct-2512-UD-Q4_K_XL (Colab Cloud)"
+ },
+ {
+  "id": "preset:gpt-oss-20b",
+  "name": "gpt-oss 20B",
+  "quant": "UD-Q4_K_XL",
+  "repo": "unsloth/gpt-oss-20b-GGUF",
+  "rev": "d449b42d93e1c2c7bda5312f5c25c8fb91dfa9b4",
+  "files": [
+   "gpt-oss-20b-UD-Q4_K_XL.gguf"
+  ],
+  "size_gb": 11.1,
+  "vram_gb": 11.1,
+  "license": "apache-2.0",
+  "alias": "gpt-oss-20b-UD-Q4_K_XL (Colab Cloud)"
+ },
+ {
+  "id": "preset:Mistral-Small-3.2-24B",
+  "name": "Mistral Small 3.2 24B",
+  "quant": "UD-Q4_K_XL",
+  "repo": "unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+  "rev": "b750ec2299225e492f1bd27cab88a0a595fa848f",
+  "files": [
+   "Mistral-Small-3.2-24B-Instruct-2506-UD-Q4_K_XL.gguf"
+  ],
+  "size_gb": 13.5,
+  "vram_gb": 13.5,
+  "license": "apache-2.0",
+  "alias": "Mistral-Small-3.2-24B-Instruct-2506-UD-Q4_K_XL (Colab Cloud)"
+ },
+ {
+  "id": "qwen4-ud-q2_k_xl",
+  "name": "Qwen4 35B-A3B",
+  "quant": "UD-Q2_K_XL",
+  "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+  "rev": "e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda",
+  "files": [
+   "UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00001-of-00002.gguf",
+   "UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf"
+  ],
+  "size_gb": 25.8,
+  "vram_gb": 15.1,
+  "license": "apache-2.0",
+  "alias": "Qwen4-35B-A3B-UD-Q2_K_XL (Colab Cloud)"
+ },
+ {
+  "id": "qwen4-ud-iq3_s",
+  "name": "Qwen4 35B-A3B",
+  "quant": "UD-IQ3_S",
+  "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+  "rev": "e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda",
+  "files": [
+   "UD-IQ3_S/Qwen4-35B-A3B-UD-IQ3_S-00001-of-00002.gguf",
+   "UD-IQ3_S/Qwen4-35B-A3B-UD-IQ3_S-00002-of-00002.gguf"
+  ],
+  "size_gb": 27.8,
+  "vram_gb": 17.1,
+  "license": "apache-2.0",
+  "alias": "Qwen4-35B-A3B-UD-IQ3_S (Colab Cloud)"
+ },
+ {
+  "id": "preset:Qwen3-Coder-30B",
+  "name": "Qwen3 Coder 30B-A3B",
+  "quant": "UD-Q4_K_XL",
+  "repo": "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
+  "rev": "b17cb02dd882d5b6ab62fc777ad2995f19668350",
+  "files": [
+   "Qwen3-Coder-30B-A3B-Instruct-UD-Q4_K_XL.gguf"
+  ],
+  "size_gb": 16.5,
+  "vram_gb": 16.5,
+  "license": "apache-2.0",
+  "alias": "Qwen3-Coder-30B-A3B-Instruct-UD-Q4_K_XL (Colab Cloud)"
+ },
+ {
+  "id": "preset:gemma-4-31B",
+  "name": "Gemma 4 31B",
+  "quant": "UD-Q4_K_XL",
+  "repo": "unsloth/gemma-4-31B-it-GGUF",
+  "rev": "c1ac76e99d5513b141e8adde7288b85c3f9c32ec",
+  "files": [
+   "gemma-4-31B-it-UD-Q4_K_XL.gguf"
+  ],
+  "size_gb": 17.5,
+  "vram_gb": 17.5,
+  "license": "apache-2.0",
+  "alias": "gemma-4-31B-it-UD-Q4_K_XL (Colab Cloud)"
+ },
+ {
+  "id": "preset:Qwen3-32B",
+  "name": "Qwen3 32B",
+  "quant": "UD-Q4_K_XL",
+  "repo": "unsloth/Qwen3-32B-GGUF",
+  "rev": "931c84066f88693a02ab8de820cfcd066d913241",
+  "files": [
+   "Qwen3-32B-UD-Q4_K_XL.gguf"
+  ],
+  "size_gb": 18.6,
+  "vram_gb": 18.6,
+  "license": "apache-2.0",
+  "alias": "Qwen3-32B-UD-Q4_K_XL (Colab Cloud)"
+ },
+ {
+  "id": "qwen4-ud-q4_k_xl",
+  "name": "Qwen4 35B-A3B",
+  "quant": "UD-Q4_K_XL",
+  "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+  "rev": "e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda",
+  "files": [
+   "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+   "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf"
+  ],
+  "size_gb": 34.1,
+  "vram_gb": 23.4,
+  "license": "apache-2.0",
+  "alias": "Qwen4-35B-A3B-UD-Q4_K_XL (Colab Cloud)"
+ },
+ {
+  "id": "preset:Llama-3.3-70B",
+  "name": "Llama 3.3 70B",
+  "quant": "UD-Q4_K_XL",
+  "repo": "unsloth/Llama-3.3-70B-Instruct-GGUF",
+  "rev": "8f14c5c5d06fca109ff16f94496147a8479711de",
+  "files": [
+   "Llama-3.3-70B-Instruct-UD-Q4_K_XL.gguf"
+  ],
+  "size_gb": 39.7,
+  "vram_gb": 39.7,
+  "license": "llama3.3",
+  "alias": "Llama-3.3-70B-Instruct-UD-Q4_K_XL (Colab Cloud)"
+ }
+]
