@@ -680,6 +680,39 @@ class HubTest(unittest.TestCase):
         page = call("GET", "/api/status")[1]["github"]
         self.assertEqual((page["stars"], page["newer"]), (128, ""))
 
+    def test_uninstall_never_leaves_a_gpu_on(self):
+        from gpu_taxi_cloud import uninstall
+        rid, app = "gputaxi-left", {"phase": "idle", "home": str(config.ROOT)}
+        run = lambda *a: uninstall.main(list(a))  # noqa: E731
+        with mock.patch.object(uninstall, "running", lambda: app), mock.patch.object(uninstall, "close_app", return_value=True) as close, \
+                mock.patch.object(uninstall, "forget", return_value=uninstall.DONE) as forget:
+            with mock.patch.dict(app, phase="starting"):
+                self.assertEqual(run(), uninstall.GPU_ON)
+            try:
+                with mock.patch.dict(fake.RUNTIMES, {f"runtimes/{rid}": {"name": f"runtimes/{rid}", "gpu": "L4"}}):
+                    self.assertEqual(run(), uninstall.OTHER_GPU)
+                    self.assertEqual(run("--another-copy"), uninstall.KEPT_SIGN_IN)
+                    colab.write_state({"runtimeId": rid})
+                    close.reset_mock()
+                    self.assertEqual(run(), uninstall.GPU_ON)
+                with mock.patch.object(colab, "list_runtimes", side_effect=OSError("no network")):
+                    self.assertEqual(run(), uninstall.UNKNOWN)
+                with mock.patch.object(colab, "_still_open", return_value=True):
+                    colab.write_state({"runtimeId": rid, "op": "operations/1"})
+                    self.assertEqual(run(), uninstall.UNKNOWN)
+                close.assert_not_called()
+                forget.assert_not_called()
+                colab.write_state({"runtimeId": rid})
+                self.assertEqual(run(), uninstall.DONE)  # Google says that the GPU is gone
+            finally:
+                colab.clear_state()
+            forget.reset_mock()
+            app["home"] = "another folder"
+            close.reset_mock()
+            self.assertEqual(run(), uninstall.KEPT_SIGN_IN)
+            close.assert_not_called()
+            forget.assert_not_called()
+
     def test_foreign_runtime_untouched(self):
         fake.RUNTIMES["runtimes/someone-else"] = {"name": "runtimes/someone-else", "gpu": "L4"}
         try:

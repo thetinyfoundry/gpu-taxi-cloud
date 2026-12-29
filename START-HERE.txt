@@ -7,6 +7,7 @@ ITALIANO
    Se chiede di installare uv, scrivi S e premi Invio
 3. Da ora apri l'app dall'icona GPU Taxi Cloud sul desktop: ti guida in tre schermate
 Non spostare questa cartella. Se la sposti, fai di nuovo doppio clic su install-windows
+Per togliere l'app: spegni la GPU e fai doppio clic su uninstall-windows
 Guida completa e soluzioni: README.it.md e la cartella docs
 
 ENGLISH
@@ -16,6 +17,7 @@ ENGLISH
    If it asks to install uv, type Y and press Enter
 3. From now on open the app from the GPU Taxi Cloud icon on the desktop: it guides you through three screens
 Do not move this folder. If you do, double-click install-windows again
+To remove the app: turn the GPU off and double-click uninstall-windows
 Full guide and fixes: README.md and the docs folder
 
 macOS and Linux, not tested yet: open a terminal in this folder and run  sh install.sh

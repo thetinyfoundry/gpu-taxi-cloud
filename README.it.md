@@ -2,7 +2,7 @@
 
 ![GPU Taxi Cloud](brand/gpu-taxi-banner.svg)
 
-[![Versione](https://img.shields.io/badge/versione-1.2.0%20beta-F5A623?style=flat-square)](https://github.com/thetinyfoundry/gpu-taxi-cloud/releases/latest)
+[![Versione](https://img.shields.io/badge/versione-1.2.1%20beta-F5A623?style=flat-square)](https://github.com/thetinyfoundry/gpu-taxi-cloud/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-1A1B1D?style=flat-square)
 [![Download](https://img.shields.io/github/downloads/thetinyfoundry/gpu-taxi-cloud/total?style=flat-square&label=download&color=F5A623)](https://github.com/thetinyfoundry/gpu-taxi-cloud/releases)
 [![Licenza](https://img.shields.io/badge/licenza-MIT%20%2B%20Commons%20Clause-1A1B1D?style=flat-square)](LICENSE)
@@ -76,7 +76,9 @@ L'app trova da sola i modelli GGUF scaricati con Unsloth, Hugging Face o LM Stud
 
 - **Aggiornare**: chiudi l'app dalle impostazioni, estrai la versione nuova nella stessa cartella, sostituisci i file e fai doppio clic su `install-windows`. Accesso, impostazioni e corse passate restano
 - **Spostare**: sposta la cartella e fai di nuovo doppio clic su `install-windows`
-- **Togliere**: spegni la GPU, premi **Esci dall'account** e **Chiudi l'app**, poi cancella la cartella e l'icona. Puoi togliere l'accesso anche dal [tuo account Google](https://myaccount.google.com/connections)
+- **Togliere, su Windows**: spegni la GPU e fai doppio clic su `uninstall-windows` nella cartella dell'app. Controlla che la GPU sia spenta, poi elimina app, impostazioni, icona, accesso Google e chiave SSH dell'app. Restano Unsloth, i tuoi modelli e ogni altro file che hai messo nella cartella. La versione 1.2.0 non ce l'ha: prima aggiorna
+- **Togliere, su macOS e Linux**: spegni la GPU, premi **Esci dall'account** e **Chiudi l'app**, poi cancella la cartella e i due file `~/.ssh/gpu_taxi_cloud_ed25519` e `~/.ssh/gpu_taxi_cloud_ed25519.pub`
+- **Cosa resta fuori dal computer**: l'accesso nel [tuo account Google](https://myaccount.google.com/connections), con il nome Google Auth Library, e il progetto gratuito `GPU Taxi Cloud` se l'ha creato l'app. Togli l'accesso solo se non lo usano altri programmi. Restano anche uv e il suo Python, perché altri programmi possono usarli
 
 ## Facoltativo: fai fare a un agente AI
 

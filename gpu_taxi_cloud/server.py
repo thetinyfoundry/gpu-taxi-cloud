@@ -1068,7 +1068,7 @@ class PanelHandler(BaseHTTPRequestHandler):
         if path == "/oauth":
             return self._oauth()
         if path == "/api/ping":
-            return self._json({"app": "gpu-taxi-cloud", "version": __version__})
+            return self._json({"app": "gpu-taxi-cloud", "version": __version__, "home": str(ROOT)})
         if path == "/api/status":
             return self._json(APP.snapshot())
         self._json({"message": "not found"}, 404)
@@ -1208,7 +1208,8 @@ class PanelHandler(BaseHTTPRequestHandler):
         APP.check_setup()
 
     def post_quit(self, body: dict[str, Any]) -> None:
-        if colab.read_state() or APP.phase in ("starting", "stopping"):
+        # The uninstaller checks the GPU by itself, or asks the user, before it forces this
+        if not body.get("force") and (colab.read_state() or APP.phase in ("starting", "stopping")):
             raise RuntimeError(tr("Spegni prima la GPU, altrimenti continuerebbe a consumare",
                                   "Turn the GPU off first, or it would keep billing"))
         threading.Thread(target=self.server.shutdown, daemon=True).start()

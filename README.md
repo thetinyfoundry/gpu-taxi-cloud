@@ -2,7 +2,7 @@
 
 ![GPU Taxi Cloud](brand/gpu-taxi-banner.svg)
 
-[![Version](https://img.shields.io/badge/version-1.2.0%20beta-F5A623?style=flat-square)](https://github.com/thetinyfoundry/gpu-taxi-cloud/releases/latest)
+[![Version](https://img.shields.io/badge/version-1.2.1%20beta-F5A623?style=flat-square)](https://github.com/thetinyfoundry/gpu-taxi-cloud/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-1A1B1D?style=flat-square)
 [![Downloads](https://img.shields.io/github/downloads/thetinyfoundry/gpu-taxi-cloud/total?style=flat-square&label=downloads&color=F5A623)](https://github.com/thetinyfoundry/gpu-taxi-cloud/releases)
 [![License](https://img.shields.io/badge/license-MIT%20%2B%20Commons%20Clause-1A1B1D?style=flat-square)](LICENSE)
@@ -72,7 +72,9 @@ The full guide, with fixes for common problems, is in [docs/unsloth.md](docs/uns
 
 - **Update**: close the app from the settings, extract the new version into the same folder, replace the files and double-click `install-windows`. Sign-in, settings and past rides stay
 - **Move**: move the folder and double-click `install-windows` again
-- **Remove**: turn the GPU off, press **Sign out** and **Close the app**, then delete the folder and the icon. You can also remove the access from [your Google account](https://myaccount.google.com/connections)
+- **Remove, on Windows**: turn the GPU off and double-click `uninstall-windows` in the app folder. It checks that the GPU is off, then deletes the app, its settings, the icon, the Google sign-in and the app's SSH key. Unsloth, your models and any other file you put in the folder stay. Version 1.2.0 does not have it: update first
+- **Remove, on macOS and Linux**: turn the GPU off, press **Sign out** and **Close the app**, then delete the folder and the two files `~/.ssh/gpu_taxi_cloud_ed25519` and `~/.ssh/gpu_taxi_cloud_ed25519.pub`
+- **What stays outside your computer**: the access in [your Google account](https://myaccount.google.com/connections), under the name Google Auth Library, and the free `GPU Taxi Cloud` project if the app created it. Remove the access only if no other program uses it. uv and its Python also stay, because other programs may use them
 
 ## Optional: let an AI agent do it
 

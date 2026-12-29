@@ -1,6 +1,6 @@
 [project]
 name = "gpu-taxi-cloud"
-version = "1.2.0b1"
+version = "1.2.1b1"
 description = "Run GGUF models on your own Google Colab GPU, behind a local OpenAI-compatible address"
 readme = "README.md"
 license = "LicenseRef-MIT-Commons-Clause"
